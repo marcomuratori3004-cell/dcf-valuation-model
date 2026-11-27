@@ -1,0 +1,39 @@
+{
+  "company": "Northwind Industrials (illustrative)",
+  "currency": "USD",
+  "first_projection_year": 2026,
+  "operating": {
+    "base_revenue": 2450.0,
+    "revenue_growth":    [0.080, 0.075, 0.065, 0.055, 0.045],
+    "ebitda_margin":     [0.205, 0.212, 0.218, 0.222, 0.225],
+    "da_pct_revenue":    [0.042, 0.041, 0.040, 0.040, 0.040],
+    "capex_pct_revenue": [0.055, 0.052, 0.048, 0.045, 0.042],
+    "nwc_pct_revenue":   [0.120, 0.118, 0.116, 0.115, 0.115],
+    "base_nwc": 297.0,
+    "tax_rate": 0.25
+  },
+  "wacc": {
+    "risk_free_rate": 0.042,
+    "levered_beta": 1.10,
+    "equity_risk_premium": 0.055,
+    "size_premium": 0.005,
+    "pre_tax_cost_of_debt": 0.060,
+    "target_debt_to_capital": 0.25
+  },
+  "bridge": {
+    "total_debt": 1150.0,
+    "cash": 320.0,
+    "minority_interest": 45.0,
+    "preferred_stock": 0.0,
+    "non_operating_assets": 60.0,
+    "basic_shares": 182.0,
+    "options": [
+      {"number": 4.5, "strike": 28.0},
+      {"number": 3.0, "strike": 41.0},
+      {"number": 2.0, "strike": 75.0}
+    ]
+  },
+  "terminal_growth": 0.025,
+  "exit_multiple": 10.0,
+  "mid_year_convention": true
+}
